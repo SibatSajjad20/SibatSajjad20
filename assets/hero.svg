@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Sibat Sajjad, AI Team Lead at Reamarc.io">
+  <title>Sibat Sajjad, AI Team Lead @ Reamarc.io</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05080F"/>
+      <stop offset="0.55" stop-color="#070C17"/>
+      <stop offset="1" stop-color="#05080F"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1B2A44" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <pattern id="gridFine" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.7" fill="#22324F" opacity="0.45"/>
+    </pattern>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00F5A0" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#00F5A0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00D9F5" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#00D9F5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#D9FFF1"/>
+      <stop offset="0.75" stop-color="#8FFFE0"/>
+      <stop offset="1" stop-color="#7DEBFF"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0; 0.3 0; -0.3 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00F5A0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00F5A0" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#00D9F5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F5A0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00F5A0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#00D9F5" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="t1"><rect x="250" y="206" width="700" height="44"/></clipPath>
+    <clipPath id="t2"><rect x="250" y="206" width="700" height="44"/></clipPath>
+    <clipPath id="t3"><rect x="250" y="206" width="700" height="44"/></clipPath>
+    <clipPath id="t4"><rect x="250" y="206" width="700" height="44"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace; }
+      .sans { font-family: 'Inter','Segoe UI',system-ui,-apple-system,sans-serif; }
+      .title { font-family: 'Inter','Segoe UI',system-ui,-apple-system,sans-serif; font-weight: 900; font-size: 92px; letter-spacing: 6px; }
+      .ghostC { fill: #00D9F5; opacity: 0; animation: glitchC 6s infinite steps(1, end); }
+      .ghostE { fill: #00F5A0; opacity: 0; animation: glitchE 6s infinite steps(1, end); }
+      @keyframes glitchC {
+        0%, 61% { opacity: 0; transform: translate(0,0); }
+        62% { opacity: .95; transform: translate(-13px, -4px); }
+        63.5% { opacity: .95; transform: translate(10px, 2px); }
+        65% { opacity: .95; transform: translate(-8px, 4px); }
+        68% { opacity: 0; transform: translate(0,0); }
+        84% { opacity: 0; }
+        85% { opacity: .95; transform: translate(3px,0); }
+        88% { opacity: 0; transform: translate(0,0); }
+        100% { opacity: 0; }
+      }
+      @keyframes glitchE {
+        0%, 61% { opacity: 0; transform: translate(0,0); }
+        62% { opacity: .95; transform: translate(13px, 4px); }
+        63.5% { opacity: .95; transform: translate(-10px, -2px); }
+        65% { opacity: .95; transform: translate(8px, -4px); }
+        68% { opacity: 0; transform: translate(0,0); }
+        84% { opacity: 0; }
+        85% { opacity: .95; transform: translate(-3px,0); }
+        88% { opacity: 0; transform: translate(0,0); }
+        100% { opacity: 0; }
+      }
+      .slice { animation: slice 6s infinite steps(1, end); }
+      @keyframes slice {
+        0%, 61.9% { transform: translateX(0); }
+        62.5% { transform: translateX(-16px); }
+        64% { transform: translateX(12px); }
+        65.5% { transform: translateX(0); }
+        100% { transform: translateX(0); }
+      }
+      .pulse { animation: pulse 1.8s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+      .ring { animation: ring 1.8s ease-out infinite; transform-origin: center; transform-box: fill-box; }
+      @keyframes ring { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(3.2); opacity: 0; } }
+      .scanline { animation: scan 5.5s linear infinite; }
+      @keyframes scan { 0% { transform: translateY(-90px); } 100% { transform: translateY(360px); } }
+      .gridmove { animation: gridmove 12s linear infinite; }
+      @keyframes gridmove { 0% { transform: translate(0,0); } 100% { transform: translate(40px,40px); } }
+      .sub { opacity: 0; }
+      .s1 { animation: cyc 12s infinite; }
+      .s2 { animation: cyc 12s infinite; animation-delay: 3s; }
+      .s3 { animation: cyc 12s infinite; animation-delay: 6s; }
+      .s4 { animation: cyc 12s infinite; animation-delay: 9s; }
+      @keyframes cyc {
+        0% { opacity: 0; transform: translateY(14px); }
+        4% { opacity: 1; transform: translateY(0); }
+        22% { opacity: 1; transform: translateY(0); }
+        26% { opacity: 0; transform: translateY(-14px); }
+        100% { opacity: 0; transform: translateY(-14px); }
+      }
+      .caret { animation: blink 1s steps(1, end) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .floatA { animation: floatA 9s ease-in-out infinite; }
+      @keyframes floatA { 0%,100% { transform: translate(0,0);} 50% { transform: translate(30px,14px);} }
+      .floatB { animation: floatB 11s ease-in-out infinite; }
+      @keyframes floatB { 0%,100% { transform: translate(0,0);} 50% { transform: translate(-26px,-12px);} }
+      .bracket { stroke: #00F5A0; stroke-width: 2; fill: none; opacity: .85; }
+      .bracketC { stroke: #00D9F5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect x="-40" y="-40" width="1280" height="420" fill="url(#gridFine)"/>
+  <g class="gridmove"><rect x="-80" y="-80" width="1360" height="500" fill="url(#grid)"/></g>
+
+  <g class="floatA"><ellipse cx="330" cy="170" rx="380" ry="190" fill="url(#glowA)"/></g>
+  <g class="floatB"><ellipse cx="900" cy="160" rx="380" ry="190" fill="url(#glowB)"/></g>
+  <ellipse cx="610" cy="330" rx="420" ry="120" fill="url(#glowC)"/>
+
+  <rect class="scanline" x="0" y="0" width="1200" height="90" fill="url(#scan)"/>
+
+  <!-- HUD corner brackets -->
+  <path class="bracket" d="M22 52V22H52"/>
+  <path class="bracket bracketC" d="M1148 22H1178V52"/>
+  <path class="bracket bracketC" d="M22 288V318H52"/>
+  <path class="bracket" d="M1148 318H1178V288"/>
+
+  <!-- top HUD labels -->
+  <text class="mono" x="64" y="44" font-size="13" letter-spacing="3" fill="#6B7C99">// PROFILE.SYS</text>
+  <text class="mono" x="1136" y="44" font-size="13" letter-spacing="3" fill="#6B7C99" text-anchor="end">FULL-STACK + AI ENGINEER</text>
+
+  <!-- status pill -->
+  <g>
+    <rect x="414" y="62" width="372" height="32" rx="16" fill="#0B1220" stroke="#1E3A3A" stroke-width="1.2"/>
+    <circle class="ring" cx="438" cy="78" r="5" fill="none" stroke="#00F5A0" stroke-width="1.5"/>
+    <circle class="pulse" cx="438" cy="78" r="5" fill="#00F5A0"/>
+    <text class="mono" x="456" y="83" font-size="14" letter-spacing="2" fill="#C9FBE8">ONLINE // AI TEAM LEAD @ REAMARC.IO</text>
+  </g>
+
+  <!-- title with chromatic ghosts -->
+  <g class="slice">
+    <text class="title" x="600" y="188" text-anchor="middle" fill="url(#titleFill)" filter="url(#softGlow)">SIBAT SAJJAD</text>
+    <text class="title ghostC" style="mix-blend-mode:screen" x="600" y="188" text-anchor="middle">SIBAT SAJJAD</text>
+    <text class="title ghostE" style="mix-blend-mode:screen" x="600" y="188" text-anchor="middle">SIBAT SAJJAD</text>
+  </g>
+
+  <!-- cycling subtitles -->
+  <g class="mono" font-size="25" font-weight="700" letter-spacing="6" text-anchor="middle">
+    <text class="sub s1" x="600" y="236" fill="#00F5A0">&lt; PRODUCTION AI SYSTEMS /&gt;</text>
+    <text class="sub s2" x="600" y="236" fill="#00D9F5">&lt; VOICE-TO-TASK AGENTS /&gt;</text>
+    <text class="sub s3" x="600" y="236" fill="#A78BFA">&lt; FULL-STACK ARCHITECTURE /&gt;</text>
+    <text class="sub s4" x="600" y="236" fill="#00F5A0">&lt; 2K SCROLL-DRIVEN 3D WEB /&gt;</text>
+  </g>
+
+  <!-- bottom metadata strip -->
+  <line x1="64" y1="282" x2="1136" y2="282" stroke="#1B2A44" stroke-width="1"/>
+  <rect x="64" y="281" width="220" height="2" fill="url(#edge)">
+    <animate attributeName="x" values="64;980;64" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <g class="mono" font-size="13" letter-spacing="3" fill="#8A9BB8">
+    <text x="64" y="308">REAMARC.IO</text>
+    <text x="196" y="308" fill="#2C3E5E">&#9670;</text>
+    <text x="226" y="308">FUSST CS '29</text>
+    <text x="372" y="308" fill="#2C3E5E">&#9670;</text>
+    <text x="402" y="308">PAKISTAN UTC+5</text>
+    <text x="1136" y="308" text-anchor="end" fill="#00F5A0">sibat@systems:~$</text>
+  </g>
+</svg>

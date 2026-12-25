@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="How I engineer AI: raw or voice input, deterministic grounding, primary LLM plus fallback, strict JSON schema, human review and production">
+  <title>How I engineer AI</title>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1B2A44" opacity=".7"/></pattern>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00F5A0"/><stop offset="1" stop-color="#00D9F5"/></linearGradient>
+    <filter id="pg" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="1200" height="230" rx="16" fill="#05080F"/>
+  <rect width="1200" height="230" rx="16" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="228" rx="16" fill="none" stroke="#16233A"/>
+  <text x="30" y="42" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="14" letter-spacing="3" fill="#6B7C99">// HOW I ENGINEER AI</text>
+  <text x="1170" y="42" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#00F5A0">LIVE DATA FLOW<tspan fill="#3E5070">  ▸  </tspan><tspan fill="#6B7C99">LLM = UNRELIABLE DEPENDENCY</tspan></text>
+  <rect x="30" y="54" width="1140" height="1.5" fill="url(#edge)" opacity=".35"/>
+  <path id="p0" d="M234 130 C 246 108, 250 152, 262 130" fill="none" stroke="#1E3A4A" stroke-width="2"/>
+  <path d="M234 130 C 246 108, 250 152, 262 130" fill="none" stroke="#00F5A0" stroke-width="2" stroke-dasharray="4 10" opacity=".55"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></path><path id="p1" d="M466 130 C 478 108, 482 152, 494 130" fill="none" stroke="#1E3A4A" stroke-width="2"/>
+  <path d="M466 130 C 478 108, 482 152, 494 130" fill="none" stroke="#00F5A0" stroke-width="2" stroke-dasharray="4 10" opacity=".55"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></path><path id="p2" d="M698 130 C 710 108, 714 152, 726 130" fill="none" stroke="#1E3A4A" stroke-width="2"/>
+  <path d="M698 130 C 710 108, 714 152, 726 130" fill="none" stroke="#00F5A0" stroke-width="2" stroke-dasharray="4 10" opacity=".55"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></path><path id="p3" d="M930 130 C 942 108, 946 152, 958 130" fill="none" stroke="#1E3A4A" stroke-width="2"/>
+  <path d="M930 130 C 942 108, 946 152, 958 130" fill="none" stroke="#00F5A0" stroke-width="2" stroke-dasharray="4 10" opacity=".55"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></path>
+  
+  <g>
+    <rect x="30" y="78" width="204" height="104" rx="14" fill="#0B1220" stroke="#1E2D47" stroke-width="1.4"/>
+    <rect x="30" y="78" width="204" height="104" rx="14" fill="none" stroke="#00D9F5" stroke-width="1.6" opacity="0.0">
+      <animate attributeName="opacity" values="0;0.9;0" dur="3s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M40 78H64M30 88V102" stroke="#00D9F5" stroke-width="2" fill="none" opacity=".9"/>
+    <path d="M224 182H200M234 172V158" stroke="#00D9F5" stroke-width="2" fill="none" opacity=".9"/>
+    <text x="132" y="108" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#00D9F5">01</text>
+    <text x="132" y="136" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#E6EDF3">RAW / VOICE</text>
+    <text x="132" y="158" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#E6EDF3">INPUT</text>
+  </g>
+  <g>
+    <rect x="262" y="78" width="204" height="104" rx="14" fill="#0B1220" stroke="#1E2D47" stroke-width="1.4"/>
+    <rect x="262" y="78" width="204" height="104" rx="14" fill="none" stroke="#00F5A0" stroke-width="1.6" opacity="0.0">
+      <animate attributeName="opacity" values="0;0.9;0" dur="3s" begin="0.6s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M272 78H296M262 88V102" stroke="#00F5A0" stroke-width="2" fill="none" opacity=".9"/>
+    <path d="M456 182H432M466 172V158" stroke="#00F5A0" stroke-width="2" fill="none" opacity=".9"/>
+    <text x="364" y="108" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#00F5A0">02</text>
+    <text x="364" y="136" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#E6EDF3">DETERMINISTIC</text>
+    <text x="364" y="158" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#E6EDF3">GROUNDING</text>
+  </g>
+  <g>
+    <rect x="494" y="78" width="204" height="104" rx="14" fill="#0B1220" stroke="#1E2D47" stroke-width="1.4"/>
+    <rect x="494" y="78" width="204" height="104" rx="14" fill="none" stroke="#A78BFA" stroke-width="1.6" opacity="0.0">
+      <animate attributeName="opacity" values="0;0.9;0" dur="3s" begin="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M504 78H528M494 88V102" stroke="#A78BFA" stroke-width="2" fill="none" opacity=".9"/>
+    <path d="M688 182H664M698 172V158" stroke="#A78BFA" stroke-width="2" fill="none" opacity=".9"/>
+    <text x="596" y="108" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#A78BFA">03</text>
+    <text x="596" y="136" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#E6EDF3">PRIMARY LLM</text>
+    <text x="596" y="158" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#E6EDF3">+ FALLBACK</text>
+  </g>
+  <g>
+    <rect x="726" y="78" width="204" height="104" rx="14" fill="#0B1220" stroke="#1E2D47" stroke-width="1.4"/>
+    <rect x="726" y="78" width="204" height="104" rx="14" fill="none" stroke="#00D9F5" stroke-width="1.6" opacity="0.0">
+      <animate attributeName="opacity" values="0;0.9;0" dur="3s" begin="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M736 78H760M726 88V102" stroke="#00D9F5" stroke-width="2" fill="none" opacity=".9"/>
+    <path d="M920 182H896M930 172V158" stroke="#00D9F5" stroke-width="2" fill="none" opacity=".9"/>
+    <text x="828" y="108" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#00D9F5">04</text>
+    <text x="828" y="136" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#E6EDF3">STRICT JSON</text>
+    <text x="828" y="158" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#E6EDF3">SCHEMA</text>
+  </g>
+  <g>
+    <rect x="958" y="78" width="204" height="104" rx="14" fill="#0B1220" stroke="#1E2D47" stroke-width="1.4"/>
+    <rect x="958" y="78" width="204" height="104" rx="14" fill="none" stroke="#00F5A0" stroke-width="1.6" opacity="0.0">
+      <animate attributeName="opacity" values="0;0.9;0" dur="3s" begin="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M968 78H992M958 88V102" stroke="#00F5A0" stroke-width="2" fill="none" opacity=".9"/>
+    <path d="M1152 182H1128M1162 172V158" stroke="#00F5A0" stroke-width="2" fill="none" opacity=".9"/>
+    <text x="1060" y="108" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#00F5A0">05</text>
+    <text x="1060" y="136" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#E6EDF3">HUMAN REVIEW</text>
+    <text x="1060" y="158" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#E6EDF3">&amp; PROD</text>
+  </g>
+  <g filter="url(#pg)" opacity=".9"><g>
+      <circle r="7" fill="#00F5A0" opacity=".25"/>
+      <circle r="3.2" fill="#B9FFE6"/>
+      <animateMotion dur="2.2s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath href="#p0"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00D9F5" opacity=".25"/>
+      <circle r="3.2" fill="#B8F6FF"/>
+      <animateMotion dur="2.2s" begin="1.10s" repeatCount="indefinite" rotate="auto"><mpath href="#p0"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00F5A0" opacity=".25"/>
+      <circle r="3.2" fill="#B9FFE6"/>
+      <animateMotion dur="2.2s" begin="0.35s" repeatCount="indefinite" rotate="auto"><mpath href="#p1"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00D9F5" opacity=".25"/>
+      <circle r="3.2" fill="#B8F6FF"/>
+      <animateMotion dur="2.2s" begin="1.45s" repeatCount="indefinite" rotate="auto"><mpath href="#p1"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00F5A0" opacity=".25"/>
+      <circle r="3.2" fill="#B9FFE6"/>
+      <animateMotion dur="2.2s" begin="0.70s" repeatCount="indefinite" rotate="auto"><mpath href="#p2"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00D9F5" opacity=".25"/>
+      <circle r="3.2" fill="#B8F6FF"/>
+      <animateMotion dur="2.2s" begin="1.80s" repeatCount="indefinite" rotate="auto"><mpath href="#p2"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00F5A0" opacity=".25"/>
+      <circle r="3.2" fill="#B9FFE6"/>
+      <animateMotion dur="2.2s" begin="1.05s" repeatCount="indefinite" rotate="auto"><mpath href="#p3"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00D9F5" opacity=".25"/>
+      <circle r="3.2" fill="#B8F6FF"/>
+      <animateMotion dur="2.2s" begin="2.15s" repeatCount="indefinite" rotate="auto"><mpath href="#p3"/></animateMotion>
+    </g></g>
+  <g>
+      <circle r="7" fill="#00F5A0" opacity=".25"/>
+      <circle r="3.2" fill="#B9FFE6"/>
+      <animateMotion dur="2.2s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath href="#p0"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00D9F5" opacity=".25"/>
+      <circle r="3.2" fill="#B8F6FF"/>
+      <animateMotion dur="2.2s" begin="1.10s" repeatCount="indefinite" rotate="auto"><mpath href="#p0"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00F5A0" opacity=".25"/>
+      <circle r="3.2" fill="#B9FFE6"/>
+      <animateMotion dur="2.2s" begin="0.35s" repeatCount="indefinite" rotate="auto"><mpath href="#p1"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00D9F5" opacity=".25"/>
+      <circle r="3.2" fill="#B8F6FF"/>
+      <animateMotion dur="2.2s" begin="1.45s" repeatCount="indefinite" rotate="auto"><mpath href="#p1"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00F5A0" opacity=".25"/>
+      <circle r="3.2" fill="#B9FFE6"/>
+      <animateMotion dur="2.2s" begin="0.70s" repeatCount="indefinite" rotate="auto"><mpath href="#p2"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00D9F5" opacity=".25"/>
+      <circle r="3.2" fill="#B8F6FF"/>
+      <animateMotion dur="2.2s" begin="1.80s" repeatCount="indefinite" rotate="auto"><mpath href="#p2"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00F5A0" opacity=".25"/>
+      <circle r="3.2" fill="#B9FFE6"/>
+      <animateMotion dur="2.2s" begin="1.05s" repeatCount="indefinite" rotate="auto"><mpath href="#p3"/></animateMotion>
+    </g><g>
+      <circle r="7" fill="#00D9F5" opacity=".25"/>
+      <circle r="3.2" fill="#B8F6FF"/>
+      <animateMotion dur="2.2s" begin="2.15s" repeatCount="indefinite" rotate="auto"><mpath href="#p3"/></animateMotion>
+    </g>
+  <text x="600" y="212" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#6B7C99">GROUND IN CODE  ·  FALL BACK GRACEFULLY  ·  VALIDATE EVERY OUTPUT  ·  KEEP A HUMAN IN THE LOOP</text>
+</svg>

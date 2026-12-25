@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="220" viewBox="0 0 580 220" role="img" aria-label="ScreenQuery AI">
+  <title>ScreenQuery AI</title>
+  
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#070C17"/></linearGradient>
+    <linearGradient id="cborder" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00D9F5" stop-opacity=".85"/><stop offset="1" stop-color="#00F5A0" stop-opacity=".35"/></linearGradient>
+    <linearGradient id="accentline" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00D9F5"/><stop offset="1" stop-color="#00F5A0" stop-opacity="0"/></linearGradient>
+    <radialGradient id="cglow" cx="0.85" cy="0.5" r="0.6"><stop offset="0" stop-color="#00D9F5" stop-opacity=".16"/><stop offset="1" stop-color="#00D9F5" stop-opacity="0"/></radialGradient>
+    <pattern id="cdots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#1B2A44" opacity=".6"/></pattern>
+    <clipPath id="cardclip"><rect x="1" y="1" width="578" height="218" rx="16"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="578" height="218" rx="16" fill="url(#cbg)"/>
+  <g clip-path="url(#cardclip)"><rect width="580" height="220" fill="url(#cdots)"/><rect width="580" height="220" fill="url(#cglow)"/></g>
+  <rect x="1" y="1" width="578" height="218" rx="16" fill="none" stroke="url(#cborder)" stroke-width="1.5"/>
+  <rect x="24" y="1.5" width="180" height="2" fill="url(#accentline)"/>
+  
+  <text x="26" y="38" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" letter-spacing="2.5" fill="#00D9F5">06</text>
+  <text x="60" y="38" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" letter-spacing="2.5" fill="#6B7C99">CHROME EXTENSION</text>
+  <text x="24" y="80" font-family="'Inter','Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="800" fill="#F0F6FC">ScreenQuery AI</text>
+  <text x="26" y="106" font-family="'Inter','Segoe UI',system-ui,-apple-system,sans-serif" font-size="14.5" font-weight="500" fill="#A9B7CC">Capture any tab, ask Gemini about it</text>
+  <g font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#8A9BB8">
+    <text x="26" y="140">Manifest V3 · React + Vite</text>
+    <text x="26" y="160">BYOK stored in chrome.storage.local</text>
+    <text x="26" y="180">Screenshots never stored · flash-lite</text>
+  </g>
+  <text x="554" y="38" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" letter-spacing="2" fill="#00D9F5">CODE ↗</text>
+  <g>
+    <rect x="372" y="56" width="184" height="140" rx="12" fill="#05080F" stroke="#1E2D47"/>
+    <rect x="386" y="70" width="156" height="10" rx="3" fill="#0F1A2C"/>
+    <circle cx="394" cy="75" r="2.2" fill="#FF5F57"/><circle cx="402" cy="75" r="2.2" fill="#FEBC2E"/><circle cx="410" cy="75" r="2.2" fill="#28C840"/>
+    <rect x="386" y="86" width="156" height="96" rx="4" fill="#0B1220"/>
+    <rect x="396" y="96" width="70" height="5" rx="2" fill="#1E2D47"/>
+    <rect x="396" y="108" width="120" height="5" rx="2" fill="#1E2D47"/>
+    <rect x="396" y="120" width="96" height="5" rx="2" fill="#1E2D47"/>
+    <rect x="396" y="140" width="136" height="30" rx="3" fill="#101C30" stroke="#1E2D47"/>
+    <g stroke="#00D9F5" stroke-width="2" fill="none">
+      <path d="M404 104v-8h8M524 96h8v8M404 166v8h8M532 166v-8h-8">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 0" dur="1s"/>
+      </path>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;10 6;0 0;-8 4;0 0" dur="5s" repeatCount="indefinite"/>
+      <path d="M410 112v-8h8" stroke="#00F5A0" stroke-width="2.2" fill="none"/>
+      <path d="M518 104h8v8" stroke="#00F5A0" stroke-width="2.2" fill="none"/>
+      <path d="M410 150v8h8" stroke="#00F5A0" stroke-width="2.2" fill="none"/>
+      <path d="M526 158h-8v-8" stroke="#00F5A0" stroke-width="2.2" fill="none"/>
+      <line x1="418" y1="134" x2="518" y2="134" stroke="#00F5A0" stroke-width="1" opacity=".7">
+        <animate attributeName="y1" values="112;156;112" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="112;156;112" dur="2.6s" repeatCount="indefinite"/>
+      </line>
+    </g>
+  </g>
+</svg>
