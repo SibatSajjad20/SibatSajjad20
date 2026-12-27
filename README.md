@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/hero.svg" alt="Sibat Sajjad, AI Team Lead at Reamarc.io, Full-Stack and AI Engineer" />
+  <img width="100%" src="./assets/hero-3d.webp" alt="Sibat Sajjad, AI Team Lead at Reamarc.io, Full-Stack and Production AI Systems, studio-lit 3D brushed-brass mechanical tourbillon" />
 </p>
 
 <p align="center">
@@ -44,6 +44,38 @@
   <a href="https://campusfound.vercel.app"><img width="49%" src="./assets/work-campusfound.svg" alt="No. VIII, CampusFound" /></a>
 </p>
 
+<details>
+  <summary><b>Inspect Blueprint № I — OneWorklane Voice-to-Task Architecture</b></summary>
+  <br />
+  <p align="center">
+    <img width="100%" src="./assets/blueprint-oneworklane.svg" alt="Blueprint No. I: OneWorklane Voice-to-Task Architecture — Audio (EN/UR/Roman UR) to Groq Whisper large-v3-turbo, Roster Phonetic Grounding, gpt-oss-120b with 20b fallback, Strict JSON Schema, and Human Review across 28 FastAPI Routers" />
+  </p>
+</details>
+
+<details>
+  <summary><b>Inspect Blueprint № II — Orion One 2K Scroll Engine</b></summary>
+  <br />
+  <p align="center">
+    <img width="100%" src="./assets/blueprint-orion.svg" alt="Blueprint No. II: Orion One 2K Scroll Engine — Lenis Smooth Scroll, GSAP ScrollTrigger, Chapter Clamp Gate, 16-Worker Decode Pool, Compressed Blob Preloader, and ImageBitmap Sliding Cache to 2K Canvas" />
+  </p>
+</details>
+
+<details>
+  <summary><b>Inspect Blueprint № III — Property ERP Transaction Engine</b></summary>
+  <br />
+  <p align="center">
+    <img width="100%" src="./assets/blueprint-propertyerp.svg" alt="Blueprint No. III: Property ERP Transaction Engine — 368-Unit 11-Floor Model, Booking and Transfer Ledger, Exact-Rounding Installment Engine, Admin Discount Queue, and Automated Legal-Agreement PDFs" />
+  </p>
+</details>
+
+<details>
+  <summary><b>Inspect Blueprint № IV — LeadAI Deterministic-First Pipeline</b></summary>
+  <br />
+  <p align="center">
+    <img width="100%" src="./assets/blueprint-leadai.svg" alt="Blueprint No. IV: LeadAI Deterministic-First Pipeline — Raw CSV Ingest, Async Job State Machine, company_key Normalization, TTL Web Enrichment with Concurrency Cap, 0-100 Rules Scoring, and Gemini JSON or Template Fallback" />
+  </p>
+</details>
+
 <p align="center">
   <img width="100%" src="./assets/divider.svg" alt="" />
 </p>
@@ -57,25 +89,24 @@
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=sibatsajjad20&show_icons=true&hide_rank=true&hide=contribs&disable_animations=true&bg_color=0C0B0A&title_color=C8A96E&icon_color=C8A96E&text_color=F2EDE4&border_color=2A2622&border_radius=4" alt="Sibat Sajjad's GitHub stats" />
-  <img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=sibatsajjad20&layout=compact&disable_animations=true&bg_color=0C0B0A&title_color=C8A96E&text_color=F2EDE4&border_color=2A2622&border_radius=4&langs_count=8" alt="Most used languages" />
+  <img width="100%" src="./assets/telemetry.svg" alt="Live Archival Telemetry: 1-year contributions, current and longest streak, public repositories, and monochrome-brass language composition" />
 </p>
+
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=sibatsajjad20&theme=dark&disable_animations=true&background=0C0B0A&border=2A2622&stroke=2A2622&ring=C8A96E&fire=C8A96E&currStreakLabel=C8A96E&sideLabels=9C9488&currStreakNum=F2EDE4&sideNums=F2EDE4&dates=635C54" alt="GitHub contribution streak" />
+  <img width="100%" src="./assets/skyline.svg" alt="Contribution Skyline, Fig. 02: 3D isometric burnished-brass commit elevation across 28 weeks" />
 </p>
 
-<!--
-  Contribution snake: appears after the first run of .github/workflows/snake.yml
-  (Actions tab, "Generate contribution snake", Run workflow). Then replace this comment with:
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
 
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SibatSajjad20/SibatSajjad20/output/github-contribution-grid-snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SibatSajjad20/SibatSajjad20/output/github-contribution-grid-snake.svg" />
-      <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/SibatSajjad20/SibatSajjad20/output/github-contribution-grid-snake-dark.svg" />
-    </picture>
-  </p>
--->
+<p align="center">
+  <img width="100%" src="./assets/guestbook.svg" alt="Archival Guestbook: visitor ledger engraved via GitHub Issues" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/SibatSajjad20/SibatSajjad20/issues/new?title=%5BGuestbook%5D+Signature&body=Write+a+short+note+(max+120+characters)+below+this+line+to+be+engraved+on+my+profile+ledger."><img height="38" src="./assets/btn-guestbook.svg" alt="Sign the Ledger" /></a>
+</p>
 
 <p align="center">
   <img width="100%" src="./assets/colophon.svg" alt="Engineered with restraint. Built to endure in production. Sibat Sajjad, MMXXVI." />
