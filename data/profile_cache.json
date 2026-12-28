@@ -32,11 +32,11 @@
     }
   ],
   "contrib": {
-    "commits": 1074,
+    "commits": 1076,
     "longest": 27,
     "peak": 317,
     "peak_day": "2026-12-15",
-    "streak": 5
+    "streak": 6
   },
   "projects": {
     "LeadAI-AI-Qualified-LeadGen-Mini-App": {
@@ -171,11 +171,11 @@
       "langs": [
         [
           "TypeScript",
-          59.2
+          59.3
         ],
         [
           "Python",
-          40.3
+          40.2
         ],
         [
           "JavaScript",
@@ -194,8 +194,8 @@
           0.0
         ]
       ],
-      "last": "26 Dec 2026",
-      "last_iso": "2026-12-26T19:53:44+05:00",
+      "last": "28 Dec 2026",
+      "last_iso": "2026-12-28T14:56:19+05:00",
       "weeks": [
         10,
         10,
@@ -212,11 +212,17 @@
         12,
         11,
         8,
-        3
+        4
       ]
     }
   },
   "recent": [
+    {
+      "date": "2026-12-28T14:56:19+05:00",
+      "msg": "feat(cc,attendance): add bulk selection, portal sheet view, and server-synced PKT timers",
+      "repo": "reamarc-app",
+      "sha": "f8600b6"
+    },
     {
       "date": "2026-12-26T19:53:44+05:00",
       "msg": "fix(crm): map WordPress/Elementor First Name, Last Name, Telephone, and Challenge fields",
@@ -228,12 +234,6 @@
       "msg": "fix(evaluations): add pymupdf and pdfplumber to backend/requirements.txt",
       "repo": "reamarc-app",
       "sha": "008be94"
-    },
-    {
-      "date": "2026-12-23T17:57:06+05:00",
-      "msg": "feat(evaluations): add monthly evaluation forms, AI autofill/summary, PDF import/export, reminders, and operations review access",
-      "repo": "reamarc-app",
-      "sha": "e74bed6"
     },
     {
       "date": "2026-12-23T16:36:59+05:00",
@@ -258,30 +258,30 @@
     "languages": [
       [
         "TypeScript",
-        63.89556949473699
+        63.948333416347786
       ],
       [
         "Python",
-        26.354477130002365
+        26.315962035153316
       ],
       [
         "Java",
-        5.065386263264563
+        5.057983580547151
       ],
       [
         "JavaScript",
-        2.477569153895734
+        2.473948372102695
       ],
       [
         "HTML",
-        1.1310185927982925
+        1.1293656938178733
       ],
       [
         "CSS",
-        0.9893210338618859
+        0.987875215253253
       ]
     ],
     "repos": 24
   },
-  "updated_pkt": "2026-12-28T14:52+05:00"
+  "updated_pkt": "2026-12-28T16:06+05:00"
 }

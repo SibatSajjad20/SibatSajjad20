@@ -2027,10 +2027,10 @@
 <text x="1070.0" y="365.0" text-anchor="end" xml:space="preserve"><tspan fill="#79C0FF"> 24 Public</tspan><tspan fill="#484F58"> | </tspan><tspan fill="#79C0FF">Peak Day: 317 commits</tspan></text>
 <text x="514.0" y="384.0" fill="#E89B54" font-weight="600" xml:space="preserve">. Commits (12m):</text>
 <text x="658.0" y="384.0" fill="#484F58" xml:space="preserve"> .......... </text>
-<text x="1070.0" y="384.0" text-anchor="end" xml:space="preserve"><tspan fill="#79C0FF"> 1,074</tspan><tspan fill="#484F58"> | </tspan><tspan fill="#79C0FF">Streak: </tspan><tspan fill="#3FB950">5d</tspan><tspan fill="#79C0FF"> (Longest: 27d)</tspan></text>
+<text x="1070.0" y="384.0" text-anchor="end" xml:space="preserve"><tspan fill="#79C0FF"> 1,076</tspan><tspan fill="#484F58"> | </tspan><tspan fill="#79C0FF">Streak: </tspan><tspan fill="#3FB950">6d</tspan><tspan fill="#79C0FF"> (Longest: 27d)</tspan></text>
 <text x="514.0" y="403.0" fill="#E89B54" font-weight="600" xml:space="preserve">. Top Split:</text>
 <text x="622.0" y="403.0" fill="#484F58" xml:space="preserve"> ................ </text>
-<text x="1070.0" y="403.0" text-anchor="end" xml:space="preserve"><tspan fill="#79C0FF"> TypeScript 63.9%</tspan><tspan fill="#484F58"> · </tspan><tspan fill="#79C0FF">Python 26.4%</tspan></text>
+<text x="1070.0" y="403.0" text-anchor="end" xml:space="preserve"><tspan fill="#79C0FF"> TypeScript 63.9%</tspan><tspan fill="#484F58"> · </tspan><tspan fill="#79C0FF">Python 26.3%</tspan></text>
 
 <text x="514.0" y="438.0" fill="#8B949E" xml:space="preserve">─ </text>
 <text x="532.0" y="438.0" fill="#F0F6FC" font-weight="700" xml:space="preserve">Recent Commits</text>
@@ -2038,17 +2038,17 @@
 <clipPath id="recentclip"><rect x="514.0" y="446.0" width="556.0" height="294.0"/></clipPath>
 <g clip-path="url(#recentclip)">
 <circle cx="519.0" cy="469.4" r="3.6" fill="#E89B54"/>
-<text x="530.0" y="474.0" fill="#E89B54" style="font-size:14.5px" xml:space="preserve">6c70f61</text>
+<text x="530.0" y="474.0" fill="#E89B54" style="font-size:14.5px" xml:space="preserve">f8600b6</text>
 <text x="603.1" y="474.0" fill="#79C0FF" style="font-size:14.5px" xml:space="preserve">reamarc-app</text>
-<text x="712.7" y="474.0" fill="#C9D1D9" style="font-size:14.5px" xml:space="preserve">fix(crm): map WordPress/Elementor...</text>
+<text x="712.7" y="474.0" fill="#C9D1D9" style="font-size:14.5px" xml:space="preserve">feat(cc,attendance): add bulk...</text>
 <circle cx="519.0" cy="517.4" r="3.6" fill="#E89B54"/>
-<text x="530.0" y="522.0" fill="#E89B54" style="font-size:14.5px" xml:space="preserve">008be94</text>
+<text x="530.0" y="522.0" fill="#E89B54" style="font-size:14.5px" xml:space="preserve">6c70f61</text>
 <text x="603.1" y="522.0" fill="#79C0FF" style="font-size:14.5px" xml:space="preserve">reamarc-app</text>
-<text x="712.7" y="522.0" fill="#C9D1D9" style="font-size:14.5px" xml:space="preserve">fix(evaluations): add pymupdf and...</text>
+<text x="712.7" y="522.0" fill="#C9D1D9" style="font-size:14.5px" xml:space="preserve">fix(crm): map WordPress/Elementor...</text>
 <circle cx="519.0" cy="565.4" r="3.6" fill="#E89B54"/>
-<text x="530.0" y="570.0" fill="#E89B54" style="font-size:14.5px" xml:space="preserve">e74bed6</text>
+<text x="530.0" y="570.0" fill="#E89B54" style="font-size:14.5px" xml:space="preserve">008be94</text>
 <text x="603.1" y="570.0" fill="#79C0FF" style="font-size:14.5px" xml:space="preserve">reamarc-app</text>
-<text x="712.7" y="570.0" fill="#C9D1D9" style="font-size:14.5px" xml:space="preserve">feat(evaluations): add monthly...</text>
+<text x="712.7" y="570.0" fill="#C9D1D9" style="font-size:14.5px" xml:space="preserve">fix(evaluations): add pymupdf and...</text>
 <circle cx="519.0" cy="613.4" r="3.6" fill="#79C0FF"/>
 <text x="530.0" y="618.0" fill="#E89B54" style="font-size:14.5px" xml:space="preserve">3ba2cab</text>
 <text x="603.1" y="618.0" fill="#79C0FF" style="font-size:14.5px" xml:space="preserve">OrionOne</text>
