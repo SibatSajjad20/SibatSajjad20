@@ -38,6 +38,222 @@
     "peak_day": "2026-12-15",
     "streak": 5
   },
+  "projects": {
+    "LeadAI-AI-Qualified-LeadGen-Mini-App": {
+      "langs": [
+        [
+          "Python",
+          51.8
+        ],
+        [
+          "TypeScript",
+          45.5
+        ],
+        [
+          "JavaScript",
+          1.4
+        ],
+        [
+          "CSS",
+          1.2
+        ]
+      ],
+      "last": "06 May 2026",
+      "last_iso": "2026-05-06T18:45:22+05:00",
+      "weeks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "OrionOne": {
+      "langs": [
+        [
+          "TypeScript",
+          98.8
+        ],
+        [
+          "CSS",
+          1.1
+        ],
+        [
+          "JavaScript",
+          0.1
+        ],
+        [
+          "HTML",
+          0.0
+        ]
+      ],
+      "last": "23 Dec 2026",
+      "last_iso": "2026-12-23T16:36:59+05:00",
+      "weeks": [
+        10,
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        7,
+        0,
+        0,
+        0,
+        3,
+        12,
+        3
+      ]
+    },
+    "propertyERP": {
+      "langs": [
+        [
+          "TypeScript",
+          86.7
+        ],
+        [
+          "Python",
+          9.5
+        ],
+        [
+          "JavaScript",
+          2.8
+        ],
+        [
+          "CSS",
+          0.6
+        ],
+        [
+          "Shell",
+          0.2
+        ],
+        [
+          "HTML",
+          0.2
+        ]
+      ],
+      "last": "19 Dec 2026",
+      "last_iso": "2026-12-19T17:30:20+05:00",
+      "weeks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        6,
+        21,
+        24,
+        10,
+        11,
+        8,
+        0
+      ]
+    },
+    "reamarc-app": {
+      "langs": [
+        [
+          "TypeScript",
+          59.2
+        ],
+        [
+          "Python",
+          40.3
+        ],
+        [
+          "JavaScript",
+          0.2
+        ],
+        [
+          "CSS",
+          0.2
+        ],
+        [
+          "Shell",
+          0.0
+        ],
+        [
+          "HTML",
+          0.0
+        ]
+      ],
+      "last": "26 Dec 2026",
+      "last_iso": "2026-12-26T19:53:44+05:00",
+      "weeks": [
+        10,
+        10,
+        11,
+        12,
+        18,
+        56,
+        104,
+        23,
+        11,
+        22,
+        16,
+        44,
+        12,
+        11,
+        8,
+        3
+      ]
+    }
+  },
+  "recent": [
+    {
+      "date": "2026-12-26T19:53:44+05:00",
+      "msg": "fix(crm): map WordPress/Elementor First Name, Last Name, Telephone, and Challenge fields",
+      "repo": "reamarc-app",
+      "sha": "6c70f61"
+    },
+    {
+      "date": "2026-12-23T19:14:25+05:00",
+      "msg": "fix(evaluations): add pymupdf and pdfplumber to backend/requirements.txt",
+      "repo": "reamarc-app",
+      "sha": "008be94"
+    },
+    {
+      "date": "2026-12-23T17:57:06+05:00",
+      "msg": "feat(evaluations): add monthly evaluation forms, AI autofill/summary, PDF import/export, reminders, and operations review access",
+      "repo": "reamarc-app",
+      "sha": "e74bed6"
+    },
+    {
+      "date": "2026-12-23T16:36:59+05:00",
+      "msg": "Update Business and Leisure card images in LocationConnects",
+      "repo": "OrionOne",
+      "sha": "3ba2cab"
+    },
+    {
+      "date": "2026-12-23T16:34:49+05:00",
+      "msg": "Adjust Future Growth card image position to show full building",
+      "repo": "OrionOne",
+      "sha": "8fdc193"
+    },
+    {
+      "date": "2026-12-19T17:30:20+05:00",
+      "msg": "feat: correct imported sales and queue admin discount approvals",
+      "repo": "propertyERP",
+      "sha": "5d09abd"
+    }
+  ],
   "repos_langs": {
     "languages": [
       [
@@ -67,14 +283,5 @@
     ],
     "repos": 24
   },
-  "scene": "day",
-  "updated_pkt": "2026-12-28T11:44+05:00",
-  "weather": {
-    "code": 0,
-    "is_day": 1,
-    "precipitation": 0.0,
-    "sunrise": "2026-12-28T07:11",
-    "sunset": "2026-12-28T17:07",
-    "temp": 12.3
-  }
+  "updated_pkt": "2026-12-28T14:52+05:00"
 }

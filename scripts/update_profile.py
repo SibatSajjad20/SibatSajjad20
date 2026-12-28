@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
-"""Regenerate the live parts of Sibat Sajjad's profile README.
+"""Refresh the live parts of Sibat Sajjad's terminal profile README.
 
-Pure Python stdlib. Reads scripts/ascii_pfp.txt (precomputed portrait) and
-scripts/pfp_comic.png, and rewrites:
-  assets/pixel-studio.svg      (Islamabad sky + clock + latest commits + language shelf)
-  assets/neofetch-dark.svg     (live GitHub stats)
-  assets/neofetch-light.svg
-  assets/comic-cover.svg       (live contribution count on the starburst)
+Pure Python stdlib. Rewrites:
+  assets/neofetch-dark.svg / neofetch-light.svg   GitHub stats + recent commits
+  assets/projects-head-dark.svg / projects-head-light.svg
+  assets/project-<slug>-dark.svg / project-<slug>-light.svg
 
-Every network source has a fallback to data/profile_cache.json, so a failed
+Every network source falls back to data/profile_cache.json, so a failed
 request never blanks the profile.
 """
 import datetime as dt
@@ -23,33 +21,34 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
-import studio  # noqa: E402
 import neofetch  # noqa: E402
-import comic  # noqa: E402
+import terminal_sections as ts  # noqa: E402
 
 USER = "SibatSajjad20"
 PKT = ZoneInfo("Asia/Karachi")
 CACHE = os.path.join(ROOT, "data", "profile_cache.json")
 UA = {"User-Agent": "sibat-profile-readme-updater", "Accept": "application/vnd.github+json"}
 
-LANG_COLORS = {
-    "TypeScript": "#3178C6", "Python": "#F1E05A", "Java": "#B07219",
-    "JavaScript": "#F0DB4F", "HTML": "#E34C26", "CSS": "#563D7C", "Shell": "#89E051",
-}
-PROJECT_REPOS = ["reamarc-app", "OrionOne", "propertyERP", "LeadAI-AI-Qualified-LeadGen-Mini-App",
-                 "AgenticDevOps", "ScreenQueryAI", "flashhire", "campusfound", "company-portfolio",
-                 "reamarc-portfolio", "srwms-sen1002"]
-SHORT = {
-    "reamarc-app": "reamarc", "OrionOne": "orion", "propertyERP": "property",
-    "LeadAI-AI-Qualified-LeadGen-Mini-App": "leadai", "AgenticDevOps": "devops",
-    "ScreenQueryAI": "screenquery", "flashhire": "flashhire", "campusfound": "campusfound",
-    "company-portfolio": "portfolio", "reamarc-portfolio": "portfolio", "srwms-sen1002": "srwms",
-    USER: "profile",
-}
+FEATURED = [p["repo"] for p in ts.PROJECTS]
+
+# Named clients that must not appear on the public profile.
+CLIENT_NAMES = [
+    "sardar's mall", "sardars mall", "sardar", "sp builders",
+]
+SECRET_RE = re.compile(
+    r"(ghp_[A-Za-z0-9]{10,}|github_pat_[A-Za-z0-9_]{10,}|sk-[A-Za-z0-9]{10,}|"
+    r"AKIA[0-9A-Z]{12,}|xox[baprs]-|-----BEGIN |"
+    r"(api[_-]?key|secret|password|passwd|token)\s*[:=]\s*\S+)",
+    re.I,
+)
 
 
 def get(url, headers=None, timeout=20):
-    req = urllib.request.Request(url, headers=headers or UA)
+    hdrs = dict(headers or UA)
+    token = os.environ.get("GITHUB_TOKEN")
+    if token and "api.github.com" in url:
+        hdrs["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=hdrs)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read().decode("utf-8", "replace")
 
@@ -68,25 +67,11 @@ def load_cache():
 
 def save_cache(data):
     os.makedirs(os.path.dirname(CACHE), exist_ok=True)
-    with open(CACHE, "w") as fh:
+    tmp = CACHE + ".tmp"
+    with open(tmp, "w") as fh:
         json.dump(data, fh, indent=2, sort_keys=True)
         fh.write("\n")
-
-
-def fetch_weather():
-    url = ("https://api.open-meteo.com/v1/forecast?latitude=33.6844&longitude=73.0479"
-           "&current=temperature_2m,weather_code,is_day,precipitation&daily=sunrise,sunset"
-           "&timezone=Asia%2FKarachi&forecast_days=1")
-    d = get_json(url)
-    cur = d["current"]
-    return {
-        "temp": cur["temperature_2m"],
-        "code": cur["weather_code"],
-        "is_day": cur["is_day"],
-        "precipitation": cur.get("precipitation", 0),
-        "sunrise": d["daily"]["sunrise"][0],
-        "sunset": d["daily"]["sunset"][0],
-    }
+    os.replace(tmp, CACHE)
 
 
 def fetch_contributions():
@@ -101,7 +86,6 @@ def fetch_contributions():
         raise RuntimeError("contribution calendar not parsed")
     ordered = sorted(days)
     total = sum(days.values())
-    # current streak: count back from today; if today is 0, start from yesterday
     cur = 0
     seq = list(reversed(ordered))
     if days[seq[0]] == 0:
@@ -133,166 +117,234 @@ def fetch_repos_and_languages():
     return {"repos": user.get("public_repos", len(repos)), "languages": shares[:6]}
 
 
-def fetch_commits():
-    items = []
-    for repo in PROJECT_REPOS:
-        try:
-            commits = get_json(f"https://api.github.com/repos/{USER}/{repo}/commits?per_page=8")
-        except Exception:
-            continue
-        for c in commits:
-            author = (c.get("author") or {}).get("login") or ""
-            name = c["commit"]["author"]["name"]
-            if author and author != USER and "sibat" not in name.lower():
-                continue
-            msg = c["commit"]["message"].splitlines()[0].strip()
-            if msg.lower().startswith(("merge ", "rename ", "delete ")):
-                continue
-            items.append({"date": c["commit"]["author"]["date"], "repo": repo, "msg": msg})
-    items.sort(key=lambda x: x["date"], reverse=True)
-    # keep variety: at most 3 per repo
-    out, per = [], {}
-    for it in items:
-        if per.get(it["repo"], 0) >= 3:
-            continue
-        per[it["repo"]] = per.get(it["repo"], 0) + 1
-        out.append(it)
-    return out[:6]
-
-
-def scene_for(now, weather):
-    code = int(weather.get("code", 0))
-    raining = code in set(range(51, 68)) | set(range(80, 83)) | set(range(95, 100)) or float(weather.get("precipitation") or 0) > 0
-    sunrise = dt.datetime.fromisoformat(weather["sunrise"]).replace(tzinfo=PKT)
-    sunset = dt.datetime.fromisoformat(weather["sunset"]).replace(tzinfo=PKT)
-    if now < sunrise - dt.timedelta(minutes=40) or now > sunset + dt.timedelta(minutes=40):
-        base = "night"
-    elif now < sunrise + dt.timedelta(minutes=50):
-        base = "dawn"
-    elif now > sunset - dt.timedelta(minutes=60):
-        base = "dusk"
-    else:
-        base = "day"
-    if raining:
-        scene = "rain_night" if base == "night" else "rain_day"
-    else:
-        scene = base
-    lamp_on = base in ("night", "dusk") or scene == "rain_day" and code >= 61
-    return scene, raining, lamp_on
-
-
-def short_msg(msg, limit):
+def sanitize_msg(msg):
+    msg = (msg or "").splitlines()[0].strip() if msg else ""
     msg = msg.replace("\u2014", "-").replace("\u2013", "-").replace("\u2019", "'")
     msg = re.sub(r"\s*\(#\d+\)\s*$", "", msg)
     msg = "".join(ch for ch in msg if 32 <= ord(ch) < 127)
-    if len(msg) > limit:
-        cut = msg[: limit - 1]
-        msg = cut.rstrip(" ,:-") + "\u2026"
+    msg = re.sub(r"\s+", " ", msg).strip()
+    low = msg.lower()
+    if any(name in low for name in CLIENT_NAMES):
+        return None
+    if SECRET_RE.search(msg):
+        return None
+    if not msg:
+        return None
     return msg
 
 
-def monitor_lines(commits):
-    lines = [[("$ git log --oneline", "#8B949E")]]
-    for c in commits[:5]:
-        repo = SHORT.get(c["repo"], c["repo"].lower())
-        prefix = repo + ": "
-        lines.append([(prefix, "#79C0FF"), (short_msg(c["msg"], 34 - len(prefix)), "#7EE787")])
-    return lines
+def fetch_repo_commits(repo, max_pages=12):
+    items = []
+    for page in range(1, max_pages + 1):
+        batch = get_json(
+            f"https://api.github.com/repos/{USER}/{repo}/commits?per_page=100&page={page}"
+        )
+        if not isinstance(batch, list) or not batch:
+            break
+        items.extend(batch)
+        if len(batch) < 100:
+            break
+    return items
 
 
-def books_for(languages):
-    books = []
-    top = languages[:5]
-    max_share = max((s for _, s in top), default=1) or 1
-    for name, share in top:
-        h = int(round(6 + 8 * (share / max_share) ** 0.5))
-        w = 4 if share >= 20 else 3
-        books.append({"name": name, "share": round(share, 1), "color": LANG_COLORS.get(name, "#8B949E"), "h": h, "w": w})
-    return books
+def commit_day(c):
+    raw = c["commit"]["committer"]["date"]
+    return dt.datetime.fromisoformat(raw.replace("Z", "+00:00")).astimezone(PKT)
+
+
+def weekly_buckets(commits, today, weeks=16):
+    counts = [0] * weeks
+    start = today - dt.timedelta(days=7 * weeks - 1)
+    for c in commits:
+        day = commit_day(c).date()
+        if day < start or day > today:
+            continue
+        idx = (day - start).days // 7
+        if 0 <= idx < weeks:
+            counts[idx] += 1
+    return counts
+
+
+def display_date(when):
+    return when.strftime("%d %b %Y")
+
+
+def fetch_project(repo, today):
+    commits = fetch_repo_commits(repo)
+    if not commits:
+        raise RuntimeError(f"no commits for {repo}")
+    langs_raw = get_json(f"https://api.github.com/repos/{USER}/{repo}/languages")
+    total = sum(langs_raw.values()) or 1
+    langs = sorted(((k, 100 * v / total) for k, v in langs_raw.items()), key=lambda kv: -kv[1])
+    newest = max(commit_day(c) for c in commits)
+    return {
+        "langs": [[k, round(v, 1)] for k, v in langs],
+        "last": display_date(newest),
+        "last_iso": newest.isoformat(timespec="seconds"),
+        "weeks": weekly_buckets(commits, today),
+    }
+
+
+def recent_from_commits(repo, commits):
+    out = []
+    for c in commits:
+        msg = c["commit"]["message"].splitlines()[0].strip()
+        if msg.lower().startswith(("merge ", "rename ", "delete ")):
+            continue
+        clean = sanitize_msg(msg)
+        if not clean:
+            continue
+        author = (c.get("author") or {}).get("login") or ""
+        name = ((c.get("commit") or {}).get("author") or {}).get("name") or ""
+        if author and author != USER and "sibat" not in name.lower() and author != "Grok-Bot":
+            continue
+        when = commit_day(c)
+        out.append({
+            "sha": c["sha"][:7],
+            "repo": repo,
+            "msg": clean,
+            "date": when.isoformat(timespec="seconds"),
+        })
+    return out
+
+
+def pick_recent(by_repo, now=None):
+    """Newest commits, at most 3 per repo, and one slot for each featured repo
+    that has a commit in the last 45 days so one busy repo cannot hide the others."""
+    items = []
+    for repo, commits in by_repo.items():
+        items.extend(recent_from_commits(repo, commits))
+    items.sort(key=lambda x: x["date"], reverse=True)
+    now = now or dt.datetime.now(PKT)
+    chosen = []
+    seen = set()
+    for repo in FEATURED:
+        mine = [it for it in items if it["repo"] == repo]
+        if not mine:
+            continue
+        when = dt.datetime.fromisoformat(mine[0]["date"])
+        if (now - when).days <= 45:
+            chosen.append(mine[0])
+            seen.add(mine[0]["sha"] + repo)
+    per = {}
+    for it in chosen:
+        per[it["repo"]] = per.get(it["repo"], 0) + 1
+    for it in items:
+        if len(chosen) >= 6:
+            break
+        key = it["sha"] + it["repo"]
+        if key in seen:
+            continue
+        if per.get(it["repo"], 0) >= 3:
+            continue
+        per[it["repo"]] = per.get(it["repo"], 0) + 1
+        chosen.append(it)
+        seen.add(key)
+    chosen.sort(key=lambda x: x["date"], reverse=True)
+    return chosen[:6]
+
+
+def write(path, text):
+    tmp = path + ".tmp"
+    with open(tmp, "w") as fh:
+        fh.write(text)
+    os.replace(tmp, path)
 
 
 def main():
     cache = load_cache()
     now = dt.datetime.now(PKT)
+    today = now.date()
     errors = []
 
-    try:
-        weather = fetch_weather()
-        cache["weather"] = weather
-    except Exception as e:
-        errors.append(f"weather: {e}")
-        weather = cache.get("weather") or {"code": 0, "is_day": 0, "precipitation": 0,
-                                           "sunrise": now.strftime("%Y-%m-%dT07:10"),
-                                           "sunset": now.strftime("%Y-%m-%dT17:06")}
     try:
         contrib = fetch_contributions()
         cache["contrib"] = contrib
     except Exception as e:
         errors.append(f"contributions: {e}")
         contrib = cache.get("contrib") or {"commits": 1072, "streak": 5, "longest": 27, "peak": 317}
+
     try:
         rl = fetch_repos_and_languages()
         cache["repos_langs"] = rl
     except Exception as e:
         errors.append(f"repos: {e}")
-        rl = cache.get("repos_langs") or {"repos": 24, "languages": [["TypeScript", 64.1], ["Python", 26.1], ["Java", 5.1], ["JavaScript", 2.5], ["HTML", 1.1]]}
-    try:
-        commits = fetch_commits()
-        if len(commits) < 3:
-            raise RuntimeError("too few commits")
-        cache["commits"] = commits
-    except Exception as e:
-        errors.append(f"commits: {e}")
-        commits = cache.get("commits") or []
+        rl = cache.get("repos_langs") or {
+            "repos": 24,
+            "languages": [["TypeScript", 64.1], ["Python", 26.1]],
+        }
 
-    scene, raining, lamp_on = scene_for(now, weather)
-    languages = [(n, float(s)) for n, s in rl["languages"]]
-    shares = dict(languages)
-    books = books_for(languages)
+    projects = dict(cache.get("projects") or {})
+    raw_commits = {}
+    for repo in FEATURED:
+        try:
+            commits = fetch_repo_commits(repo)
+            if not commits:
+                raise RuntimeError("empty commit list")
+            raw_commits[repo] = commits
+            langs_raw = get_json(f"https://api.github.com/repos/{USER}/{repo}/languages")
+            total = sum(langs_raw.values()) or 1
+            langs = sorted(((k, 100 * v / total) for k, v in langs_raw.items()), key=lambda kv: -kv[1])
+            newest = max(commit_day(c) for c in commits)
+            projects[repo] = {
+                "langs": [[k, round(v, 1)] for k, v in langs],
+                "last": display_date(newest),
+                "last_iso": newest.isoformat(timespec="seconds"),
+                "weeks": weekly_buckets(commits, today),
+            }
+        except Exception as e:
+            errors.append(f"{repo}: {e}")
+            if repo not in projects:
+                errors.append(f"{repo}: no cached project data")
+
+    if raw_commits and len(raw_commits) == len(FEATURED):
+        recent = pick_recent(raw_commits)
+        if len(recent) < 3:
+            errors.append("recent commits: too few usable commits, keeping cache")
+            recent = cache.get("recent") or recent
+        else:
+            cache["recent"] = recent
+    else:
+        errors.append("recent commits: incomplete fetch, keeping cache")
+        recent = cache.get("recent") or []
+        # refresh week buckets from cache dates? keep cached project weeks
+
+    cache["projects"] = projects
 
     with open(os.path.join(HERE, "ascii_pfp.txt")) as fh:
         art = fh.read().rstrip("\n").split("\n")
 
-    sky_word = {"night": "night sky", "rain_night": "rainy night", "day": "daylight", "rain_day": "rain",
-                "dawn": "sunrise", "dusk": "sunset"}[scene]
-    studio_data = {
-        "scene": scene, "raining": raining, "lamp_on": lamp_on,
-        "hour": now.hour, "minute": now.minute,
-        "monitor_lines": monitor_lines(commits),
-        "books": books,
-        "aria": (f"Pixel studio of Sibat Sajjad: the window shows Islamabad's {sky_word} at "
-                 f"{now.strftime('%H:%M')} PKT, the clock reads Islamabad time, the monitor lists latest commits, "
-                 f"and the shelf holds a book for each language."),
-    }
-    assets = os.path.join(ROOT, "assets")
-    os.makedirs(assets, exist_ok=True)
-    with open(os.path.join(assets, "pixel-studio.svg"), "w") as fh:
-        fh.write(studio.studio_svg(studio_data))
-
+    shares = dict((n, float(s)) for n, s in rl["languages"])
     stats = {
         "repos": rl["repos"], "peak": contrib["peak"], "commits": contrib["commits"],
         "streak": contrib["streak"], "longest": contrib["longest"],
         "ts": shares.get("TypeScript", 0.0), "py": shares.get("Python", 0.0),
     }
+
+    assets = os.path.join(ROOT, "assets")
+    os.makedirs(assets, exist_ok=True)
     for theme in ("dark", "light"):
         svg, _ = neofetch.neofetch_svg(theme, art, stats)
-        with open(os.path.join(assets, f"neofetch-{theme}.svg"), "w") as fh:
-            fh.write(svg)
-    with open(os.path.join(assets, "comic-cover.svg"), "w") as fh:
-        fh.write(comic.cover_svg(contrib["commits"]))
-    for pn in comic.PANELS:
-        path = os.path.join(assets, pn["file"])
-        if not os.path.exists(path):
-            with open(path, "w") as fh:
-                fh.write(comic.panel_svg(pn))
+        svg = ts.attach_recent(svg, theme, recent)
+        write(os.path.join(assets, f"neofetch-{theme}.svg"), svg)
+        write(os.path.join(assets, f"projects-head-{theme}.svg"), ts.header_svg(theme, len(ts.PROJECTS)))
+        for p in ts.PROJECTS:
+            data = projects.get(p["repo"]) or {"langs": [], "last": "", "weeks": [0] * 16}
+            write(os.path.join(assets, f"project-{p['slug']}-{theme}.svg"), ts.card_svg(theme, p, data))
 
     cache["updated_pkt"] = now.isoformat(timespec="minutes")
-    cache["scene"] = scene
+    # drop studio-only keys if present
+    for k in ("weather", "scene"):
+        cache.pop(k, None)
     save_cache(cache)
-    print(json.dumps({"time_pkt": now.strftime("%Y-%m-%d %H:%M"), "scene": scene, "raining": raining,
-                      "lamp_on": lamp_on, "stats": stats, "books": books,
-                      "commits": [c["repo"] + ": " + c["msg"] for c in commits[:5]],
-                      "errors": errors}, indent=2))
+    print(json.dumps({
+        "time_pkt": now.strftime("%Y-%m-%d %H:%M"),
+        "stats": stats,
+        "recent": [c["sha"] + " " + c["repo"] + ": " + c["msg"] for c in recent],
+        "projects": {k: {"last": v.get("last"), "weeks": v.get("weeks"), "langs": v.get("langs", [])[:3]}
+                     for k, v in projects.items()},
+        "errors": errors,
+    }, indent=2))
 
 
 if __name__ == "__main__":

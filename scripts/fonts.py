@@ -5,9 +5,6 @@ import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 FAMILY = {
-    "vt323": "StudioTerm",
-    "bangers": "ComicDisplay",
-    "archivo": "ComicLabel",
     "jbmono": "NeoMono",
 }
 

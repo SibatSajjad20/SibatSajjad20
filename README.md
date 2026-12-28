@@ -1,27 +1,21 @@
 <p align="center">
-  <img src="./assets/pixel-studio.svg" width="100%" alt="Pixel studio of Sibat Sajjad: a night window over Islamabad, a monitor listing the latest commits, and a shelf of language books" />
-</p>
-
-<p align="center"><em>The window shows Islamabad's sky right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</em></p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/neofetch-light.svg" />
-    <img src="./assets/neofetch-light.svg" width="100%" alt="sibat@reamarc — ASCII portrait of Sibat Sajjad beside role, focus, education, contact and GitHub stats" />
+    <img src="./assets/neofetch-light.svg" width="100%" alt="sibat@reamarc — ASCII portrait of Sibat Sajjad beside role, focus, education, contact, GitHub stats and recent commits" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/comic-cover.svg" width="100%" alt="Comic issue cover: Sibat Sajjad, Issue #01, 2026 edition" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-head-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-head-light.svg" />
+    <img src="./assets/projects-head-light.svg" width="100%" alt="sibat@reamarc:~$ ls -l ~/projects" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://oneworklane.com"><img src="./assets/panel-oneworklane.svg" width="49%" alt="Chapter 01: OneWorklane — voice AI ops and real-time extraction" /></a>
-  <a href="https://github.com/SibatSajjad20/OrionOne"><img src="./assets/panel-orion.svg" width="49%" alt="Chapter 02: Orion One — multi-agent orchestration and AI workspace" /></a>
-  <br />
-  <a href="https://property-erp-zeta.vercel.app"><img src="./assets/panel-propertyerp.svg" width="49%" alt="Chapter 03: Property ERP — full-stack property and ledger suite" /></a>
-  <a href="https://github.com/SibatSajjad20/LeadAI-AI-Qualified-LeadGen-Mini-App"><img src="./assets/panel-leadai.svg" width="49%" alt="Chapter 04: LeadAI — 4-stage autonomous lead qualification" /></a>
+  <a href="https://oneworklane.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-oneworklane-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-oneworklane-light.svg" /><img src="./assets/project-oneworklane-light.svg" width="50%" alt="OneWorklane — ops workspace with voice-to-task extraction, attendance, CRM and evaluations" /></picture></a><a href="https://github.com/SibatSajjad20/OrionOne"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-orion-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-orion-light.svg" /><img src="./assets/project-orion-light.svg" width="50%" alt="Orion One — scroll-driven cinematic site for a luxury lakefront development, with 3D scenes" /></picture></a><br /><a href="https://property-erp-zeta.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-propertyerp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-propertyerp-light.svg" /><img src="./assets/project-propertyerp-light.svg" width="50%" alt="Property ERP — property and inventory ledger: bookings, sales, installments, billing and reports" /></picture></a><a href="https://github.com/SibatSajjad20/LeadAI-AI-Qualified-LeadGen-Mini-App"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-leadai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-leadai-light.svg" /><img src="./assets/project-leadai-light.svg" width="50%" alt="LeadAI — lead qualification: dedupe, enrich and score leads, then draft AI outreach" /></picture></a>
 </p>
 
 <p align="center">
