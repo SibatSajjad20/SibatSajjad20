@@ -2030,5 +2030,5 @@
 <text x="1070.0" y="384.0" text-anchor="end" xml:space="preserve"><tspan fill="#79C0FF"> 1,074</tspan><tspan fill="#484F58"> | </tspan><tspan fill="#79C0FF">Streak: </tspan><tspan fill="#3FB950">5d</tspan><tspan fill="#79C0FF"> (Longest: 27d)</tspan></text>
 <text x="514.0" y="403.0" fill="#E89B54" font-weight="600" xml:space="preserve">. Top Split:</text>
 <text x="622.0" y="403.0" fill="#484F58" xml:space="preserve"> ................ </text>
-<text x="1070.0" y="403.0" text-anchor="end" xml:space="preserve"><tspan fill="#79C0FF"> TypeScript 64.1%</tspan><tspan fill="#484F58"> · </tspan><tspan fill="#79C0FF">Python 26.1%</tspan></text>
+<text x="1070.0" y="403.0" text-anchor="end" xml:space="preserve"><tspan fill="#79C0FF"> TypeScript 63.9%</tspan><tspan fill="#484F58"> · </tspan><tspan fill="#79C0FF">Python 26.4%</tspan></text>
 </svg>
