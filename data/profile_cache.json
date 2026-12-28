@@ -32,7 +32,7 @@
     }
   ],
   "contrib": {
-    "commits": 1076,
+    "commits": 1079,
     "longest": 27,
     "peak": 317,
     "peak_day": "2026-12-15",
@@ -101,21 +101,21 @@
       "last": "23 Dec 2026",
       "last_iso": "2026-12-23T16:36:59+05:00",
       "weeks": [
-        10,
+        8,
         0,
         15,
         0,
         0,
         0,
         0,
-        1,
-        5,
+        2,
+        4,
         7,
         0,
         0,
         0,
-        3,
-        12,
+        5,
+        10,
         3
       ]
     },
@@ -161,8 +161,8 @@
         6,
         21,
         24,
-        10,
-        11,
+        14,
+        7,
         8,
         0
       ]
@@ -195,28 +195,34 @@
         ]
       ],
       "last": "28 Dec 2026",
-      "last_iso": "2026-12-28T14:56:19+05:00",
+      "last_iso": "2026-12-28T19:28:50+05:00",
       "weeks": [
         10,
-        10,
-        11,
-        12,
-        18,
-        56,
-        104,
-        23,
-        11,
-        22,
-        16,
-        44,
-        12,
-        11,
+        20,
+        6,
         8,
-        4
+        24,
+        78,
+        75,
+        24,
+        12,
+        22,
+        28,
+        32,
+        13,
+        7,
+        8,
+        5
       ]
     }
   },
   "recent": [
+    {
+      "date": "2026-12-28T19:28:50+05:00",
+      "msg": "fix(crm): populate lead brief from ingest note and dispatch alerts asynchronously",
+      "repo": "reamarc-app",
+      "sha": "1de6f44"
+    },
     {
       "date": "2026-12-28T14:56:19+05:00",
       "msg": "feat(cc,attendance): add bulk selection, portal sheet view, and server-synced PKT timers",
@@ -228,12 +234,6 @@
       "msg": "fix(crm): map WordPress/Elementor First Name, Last Name, Telephone, and Challenge fields",
       "repo": "reamarc-app",
       "sha": "6c70f61"
-    },
-    {
-      "date": "2026-12-23T19:14:25+05:00",
-      "msg": "fix(evaluations): add pymupdf and pdfplumber to backend/requirements.txt",
-      "repo": "reamarc-app",
-      "sha": "008be94"
     },
     {
       "date": "2026-12-23T16:36:59+05:00",
@@ -258,30 +258,30 @@
     "languages": [
       [
         "TypeScript",
-        63.948333416347786
+        64.13337902478939
       ],
       [
         "Python",
-        26.315962035153316
+        26.275692714417794
       ],
       [
         "Java",
-        5.057983580547151
+        5.072619734441206
       ],
       [
         "JavaScript",
-        2.473948372102695
-      ],
-      [
-        "HTML",
-        1.1293656938178733
+        2.4811071713600317
       ],
       [
         "CSS",
-        0.987875215253253
+        0.9907338037496998
+      ],
+      [
+        "HTML",
+        0.9596854700005781
       ]
     ],
     "repos": 24
   },
-  "updated_pkt": "2026-12-28T16:06+05:00"
+  "updated_pkt": "2026-12-29T03:32+05:00"
 }
