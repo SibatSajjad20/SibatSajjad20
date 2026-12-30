@@ -32,11 +32,11 @@
     }
   ],
   "contrib": {
-    "commits": 1079,
+    "commits": 1085,
     "longest": 27,
     "peak": 317,
     "peak_day": "2026-12-15",
-    "streak": 0
+    "streak": 1
   },
   "projects": {
     "LeadAI-AI-Qualified-LeadGen-Mini-App": {
@@ -101,7 +101,7 @@
       "last": "23 Dec 2026",
       "last_iso": "2026-12-23T16:36:59+05:00",
       "weeks": [
-        3,
+        0,
         1,
         14,
         0,
@@ -109,13 +109,13 @@
         0,
         1,
         1,
-        6,
-        5,
+        8,
+        3,
         0,
         0,
         0,
-        6,
-        12,
+        11,
+        7,
         0
       ]
     },
@@ -158,12 +158,12 @@
         0,
         11,
         0,
-        10,
-        23,
-        20,
-        12,
-        8,
-        7,
+        13,
+        36,
+        5,
+        13,
+        9,
+        4,
         0
       ]
     },
@@ -194,29 +194,35 @@
           0.0
         ]
       ],
-      "last": "28 Dec 2026",
-      "last_iso": "2026-12-28T19:28:50+05:00",
+      "last": "30 Dec 2026",
+      "last_iso": "2026-12-30T16:44:30+05:00",
       "weeks": [
-        9,
-        19,
+        11,
+        16,
         8,
-        6,
-        29,
-        96,
-        52,
+        7,
+        40,
+        103,
+        44,
+        19,
+        12,
+        23,
         30,
-        10,
-        18,
-        36,
         27,
-        13,
-        4,
+        14,
+        2,
         10,
-        3
+        4
       ]
     }
   },
   "recent": [
+    {
+      "date": "2026-12-30T16:44:30+05:00",
+      "msg": "feat(evaluations): add afternoon reminders, admin team-lead settings, and optional empty-team forms",
+      "repo": "reamarc-app",
+      "sha": "a853798"
+    },
     {
       "date": "2026-12-28T19:28:50+05:00",
       "msg": "fix(crm): populate lead brief from ingest note and dispatch alerts asynchronously",
@@ -228,12 +234,6 @@
       "msg": "feat(cc,attendance): add bulk selection, portal sheet view, and server-synced PKT timers",
       "repo": "reamarc-app",
       "sha": "f8600b6"
-    },
-    {
-      "date": "2026-12-26T19:53:44+05:00",
-      "msg": "fix(crm): map WordPress/Elementor First Name, Last Name, Telephone, and Challenge fields",
-      "repo": "reamarc-app",
-      "sha": "6c70f61"
     },
     {
       "date": "2026-12-23T16:36:59+05:00",
@@ -258,30 +258,30 @@
     "languages": [
       [
         "TypeScript",
-        64.13337902478939
+        64.11167624231877
       ],
       [
         "Python",
-        26.275692714417794
+        26.31671468125435
       ],
       [
         "Java",
-        5.072619734441206
+        5.062401862593643
       ],
       [
         "JavaScript",
-        2.4811071713600317
+        2.4761094312485668
       ],
       [
         "CSS",
-        0.9907338037496998
+        0.9887381503059713
       ],
       [
         "HTML",
-        0.9596854700005781
+        0.9577523577903616
       ]
     ],
     "repos": 24
   },
-  "updated_pkt": "2026-12-30T11:36+05:00"
+  "updated_pkt": "2026-12-31T00:36+05:00"
 }
